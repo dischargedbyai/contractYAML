@@ -1,0 +1,16 @@
+{
+  "name": "contractYAML",
+  "short_name": "contractYAML",
+  "description": "Local-first YAML Contract Studio & Viewer for OpenAPI, AsyncAPI, and configuration specs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F7F4",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

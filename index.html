@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contractYAML</title>
+    <meta
+      name="description"
+      content="contractYAML is a local-first YAML Contract Studio and OpenAPI viewer. Inspect anchors and $ref chains, preview endpoints, run AST-based semantic diffs, manage contract versions, generate test payloads, and validate wire JSON drift directly in your browser."
+    />
+    <meta
+      name="keywords"
+      content="YAML viewer, OpenAPI 3.1 viewer, AsyncAPI, Swagger preview, semantic YAML diff, breaking change detector, schema drift validator, YAML anchors, JSON pointer $ref inspector, local-first developer tool"
+    />
+    <meta name="application-name" content="contractYAML" />
+    <meta name="robots" content="index, follow" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F7F7F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="contractYAML" />
+    <meta property="og:title" content="contractYAML: Local-First YAML Contract Studio" />
+    <meta
+      property="og:description"
+      content="Inspect YAML anchors and $ref pointers, preview OpenAPI contracts, run AST semantic diffs, maintain versions, and validate JSON wire drift locally with zero backend."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="contractYAML: Local-First YAML Contract Studio" />
+    <meta
+      name="twitter:description"
+      content="Inspect OpenAPI and YAML contracts, compare breaking vs additive AST changes, and validate wire JSON drift directly in your browser."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "contractYAML",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Local-first YAML Contract Studio and Viewer for OpenAPI, AsyncAPI, and configuration specs with X-Ray anchor and $ref inspection, interactive API preview, AST semantic diffing, versioning, payload generation, and schema-to-wire drift validation.",
+        "featureList": [
+          "X-Ray YAML anchor, alias, and $ref pointer inspector",
+          "Interactive Swagger-style OpenAPI and structured YAML preview",
+          "AST-based semantic contract diff grouped into breaking, additive, and cosmetic changes",
+          "Local multi-version file history backed by IndexedDB",
+          "Live valid, edge-case, and malformed payload generator with JSON, curl, and TypeScript export",
+          "Schema-to-wire JSON drift validator"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <div style="padding: 24px; font-family: system-ui, sans-serif; color: #171717;">
+        contractYAML requires JavaScript enabled to parse, diff, and validate YAML contracts locally in your browser.
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
